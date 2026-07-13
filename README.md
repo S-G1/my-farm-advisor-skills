@@ -240,3 +240,7 @@ my-farm-advisor-skills/
 | Change catalog structure | Root [`AGENTS.md`](AGENTS.md) and `scripts/validate.sh` | `bash -n scripts/validate.sh && ./scripts/validate.sh` |
 
 Keep edits focused, keep generated outputs out of Git, and route through the nearest `INDEX.md` before opening detailed workflow docs.
+
+### Custom EDA Subskill: `eda-field-compare`
+
+A field-level comparison subskill lives under `my-farm-advisor/eda/eda-field-compare/`. It generates static PNG visualizations and CSV summary tables comparing field boundaries, CDL/cropland classifications, and weather data across growers. Output files are saved to `${DATA_PIPELINE_DATA_ROOT}/data-pipeline/eda/eda-field-compare/output/` and include plots for boundary size, crop composition, temperature profiles, and a cross-grower geospatial map.
